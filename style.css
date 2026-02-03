@@ -1,0 +1,42 @@
+body {
+    background-color: #f2f2f2;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h1 {
+    color: #ff6600;
+}
+
+p {
+    font-size: 18px;
+}
+
+button {
+    padding: 12px 20px;
+    font-size: 16px;
+    background-color: #ff6600;
+    color: rgb(151, 230, 23);
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #cc5200;
+}
+/* Dark Mode */
+.dark-mode {
+    background-color: #1a1a1a;
+    color: #f2f2f2;
+}
+
+.dark-mode button {
+    background-color: #555555;
+    color: white;
+}
+
+.dark-mode button:hover {
+    background-color: #333333;
+}
+
